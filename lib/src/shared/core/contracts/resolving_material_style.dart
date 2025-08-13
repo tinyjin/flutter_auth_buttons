@@ -1,15 +1,5 @@
 import 'package:flutter/material.dart'
-    show
-        BorderSide,
-        Color,
-        EdgeInsets,
-        FontWeight,
-        MaterialState,
-        MouseCursor,
-        OutlinedBorder,
-        Size,
-        TextStyle;
-import 'package:google_fonts/google_fonts.dart';
+    show BorderSide, Color, EdgeInsets, FontWeight, MaterialState, MouseCursor, OutlinedBorder, Size, TextStyle;
 
 ///[ResolvingMaterialStyle] a mixin which provides the resolve methods for [AuthButton]s.
 ///
@@ -18,8 +8,7 @@ import 'package:google_fonts/google_fonts.dart';
 /// This is mixed in [AuthButtonStyleButton], its methods are implemented in the concrete [AuthButton]s.
 mixin ResolvingMaterialStyle {
   TextStyle? resolveTextStyle(Set<MaterialState> states) {
-    return GoogleFonts.getFont(
-      'Roboto',
+    return const TextStyle(
       fontSize: 18,
       fontWeight: FontWeight.bold,
       letterSpacing: 0.50,

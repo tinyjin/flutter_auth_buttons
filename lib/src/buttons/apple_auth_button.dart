@@ -9,7 +9,6 @@ import 'package:auth_buttons/src/helpers/auth_resolved_icon_url.dart';
 import 'package:auth_buttons/src/shared/base/contracts/auth_button.dart';
 import 'package:auth_buttons/src/utils/auth_icons.dart';
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 ///create apple authentication button with multiple styles.
 ///
@@ -98,10 +97,9 @@ class AppleAuthButton extends AuthButton {
 
   @override
   TextStyle? resolveTextStyle(Set<MaterialState> states) {
-    return GoogleFonts.getFont(
-      'Source Sans 3',
-      fontWeight: FontWeight.w600,
+    return const TextStyle(
       fontSize: 18,
+      fontWeight: FontWeight.w600,
     );
   }
 
